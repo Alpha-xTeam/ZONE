@@ -93,43 +93,43 @@ Built in Rust with a small Tauri + React desktop window. Free and open source un
     <th align="left">Matched extensions</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-images.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-images.svg" width="34" alt=""></td>
     <td><b>Images</b></td>
     <td align="right">18</td>
     <td><code>.jpg</code> <code>.jpeg</code> <code>.png</code> <code>.gif</code> <code>.webp</code> <code>.bmp</code> <code>.svg</code> <code>.ico</code> <code>.tif</code> <code>.tiff</code> <code>.heic</code> <code>.heif</code> <code>.avif</code> <code>.raw</code> <code>.cr2</code> <code>.nef</code> <code>.dng</code> <code>.psd</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-videos.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-videos.svg" width="34" alt=""></td>
     <td><b>Videos</b></td>
     <td align="right">11</td>
     <td><code>.mp4</code> <code>.mkv</code> <code>.avi</code> <code>.mov</code> <code>.wmv</code> <code>.flv</code> <code>.webm</code> <code>.m4v</code> <code>.mpg</code> <code>.mpeg</code> <code>.3gp</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-audio.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-audio.svg" width="34" alt=""></td>
     <td><b>Audio</b></td>
     <td align="right">11</td>
     <td><code>.mp3</code> <code>.wav</code> <code>.flac</code> <code>.aac</code> <code>.ogg</code> <code>.oga</code> <code>.m4a</code> <code>.wma</code> <code>.opus</code> <code>.aiff</code> <code>.mid</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-documents.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-documents.svg" width="34" alt=""></td>
     <td><b>Documents</b></td>
     <td align="right">16</td>
     <td><code>.pdf</code> <code>.doc</code> <code>.docx</code> <code>.xls</code> <code>.xlsx</code> <code>.ppt</code> <code>.pptx</code> <code>.txt</code> <code>.md</code> <code>.rtf</code> <code>.odt</code> <code>.ods</code> <code>.odp</code> <code>.csv</code> <code>.epub</code> <code>.mobi</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-archives.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-archives.svg" width="34" alt=""></td>
     <td><b>Archives</b></td>
     <td align="right">10</td>
     <td><code>.zip</code> <code>.rar</code> <code>.7z</code> <code>.tar</code> <code>.gz</code> <code>.bz2</code> <code>.xz</code> <code>.zst</code> <code>.iso</code> <code>.cab</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-programs.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-programs.svg" width="34" alt=""></td>
     <td><b>Programs</b></td>
     <td align="right">12</td>
     <td><code>.exe</code> <code>.msi</code> <code>.appx</code> <code>.msix</code> <code>.apk</code> <code>.deb</code> <code>.rpm</code> <code>.appimage</code> <code>.bat</code> <code>.cmd</code> <code>.ps1</code> <code>.lnk</code></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/cat-code.svg" width="28" alt=""></td>
+    <td align="center"><img src="assets/icons/cat-code.svg" width="34" alt=""></td>
     <td><b>Code</b></td>
     <td align="right">25</td>
     <td><code>.rs</code> <code>.py</code> <code>.js</code> <code>.ts</code> <code>.jsx</code> <code>.tsx</code> <code>.html</code> <code>.css</code> <code>.scss</code> <code>.json</code> <code>.toml</code> <code>.yaml</code> <code>.yml</code> <code>.xml</code> <code>.c</code> <code>.cpp</code> <code>.h</code> <code>.hpp</code> <code>.cs</code> <code>.java</code> <code>.go</code> <code>.php</code> <code>.sh</code> <code>.sql</code> <code>.ipynb</code></td>
